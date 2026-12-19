@@ -1,0 +1,22 @@
+# 编译产物
+build/
+*.exe
+*.o
+*.obj
+*.gch
+a.out
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.vs/
+*.user
+*.swp
+.DS_Store
+Thumbs.db
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 注意：tests/**/*.out 是测试答案，必须提交，不要在这里忽略 *.out

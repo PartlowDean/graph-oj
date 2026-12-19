@@ -1,0 +1,13 @@
+# 统一换行符，避免 Windows/Linux 协作时整文件 diff
+* text=auto
+
+*.cpp   text eol=lf
+*.hpp   text eol=lf
+*.py    text eol=lf
+*.md    text eol=lf
+*.sh    text eol=lf
+*.in    text eol=lf
+*.out   text eol=lf
+
+*.exe   binary
+*.pdf   binary
